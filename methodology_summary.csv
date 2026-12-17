@@ -1,0 +1,8 @@
+Stage,Step,Input,Output,Notes
+1. Data Preparation,Merge per-version CSVs,260 versions × 501 seeds per version,"importantVals.csv (129,759 rows)",Detected and removed duplicate vector (version 33)
+1. Data Preparation,Version-level aggregation,importantVals.csv,"average_speeds.csv (260 rows, 1 per version)",Averaged metrics across all seeds; computed fraction_traversed
+2. Baseline Regression,regress.py: Linear/Ridge/Lasso/RF/NN,Vector features (9 positions),R² scores per model per label,80/20 train/test split; both with and without auxiliary features
+2. Baseline Regression,enhanced_hangtime.py: Focused hang_time modeling,"Vector + engineered features (PCA, sum, longest_run, transitions) + avg_speed","RF/HGB/MLP with RandomizedSearchCV (20 iterations, 5-fold CV)",Feature engineering to improve weak hang_time predictions; log-transform tested
+3. Interpretability,Decision tree rules extraction,Best RF model per label,rules_*.txt (if-then statements),Small decision trees (max_depth=3) for readability; hung_time uses vectors only
+3. Interpretability,Probabilistic rules extraction,Best RF model per label,prob_rules_*.txt + heatmaps,"P(1|top-q), P(1|rest), P(top-q|1), RF importance per position"
+4. Visualization,Heatmap generation,Probabilistic rules,"4 heatmaps (prob_top_q, prob_diff, rf_importance, cond_prob_top)",Visual summary for all 6 labels × 9 positions

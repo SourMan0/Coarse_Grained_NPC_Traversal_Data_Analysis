@@ -1,0 +1,4 @@
+outcome,label,cv_r2_linear,cv_r2_rf,n_sig_sites
+maxZ_mean,penetration depth,-0.05774005894086949,-0.08569674708135286,2
+nevents_mean,re-engagement count,-0.05145839969864102,-0.1332688713946436,0
+num_in,num_entered (anchor),0.37342055923193107,0.29158689131687465,8

@@ -1,0 +1,7 @@
+group,outcome,adjusted_for,F,df1,df2,p_value,significant_0.05
+"N-terminal (BS2,BS3,BS4)",entry (num_entered),none,25.43,3,249,2.189557490100259e-14,True
+"N-terminal (BS2,BS3,BS4)",exit (num_exited),num_entered,0.15,3,248,0.9306047112895562,False
+"N-terminal (BS2,BS3,BS4)","raw exit (num_exited, ref)",none,2.49,3,249,0.06110692198438389,False
+"C-terminal (BS7,BS9)",entry (num_entered),none,73.0,2,249,1.122946115595458e-25,True
+"C-terminal (BS7,BS9)",exit (num_exited),num_entered,6.25,2,248,0.002240612775370173,True
+"C-terminal (BS7,BS9)","raw exit (num_exited, ref)",none,28.72,2,249,5.987276172316527e-12,True

@@ -1,0 +1,8 @@
+Label,Unit,Interpretation_Model,RMSE,R2
+avg_speed,units/s,RandomForest,0.001,0.22
+avg_speed,nm/ns,RandomForest,0.001,0.22
+strict_speed,nm/ns,RandomForest,0.001,0.12
+hang_time,"fraction (hang_time/(time_in_pore+hang_time))",MLPRegressor (64,32),0.060,0.0706
+fraction_traversed,proportion,RandomForest,0.105,0.10
+num_entered,count,RandomForest,4.472,0.54
+num_exited,count,RandomForest,1.871,0.48

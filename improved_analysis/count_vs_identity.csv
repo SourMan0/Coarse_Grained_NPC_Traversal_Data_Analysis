@@ -1,0 +1,3 @@
+model,r2,n_params
+count_only (num_in ~ bind_count),0.20615151915530405,2
+site_identity (num_in ~ 9 sites),0.4421790187379919,10

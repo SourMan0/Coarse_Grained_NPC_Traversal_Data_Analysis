@@ -1,0 +1,26 @@
+Label: avg_speed
+Top-quartile threshold (>=): 0.0054745411897369
+
+Decision tree rules (max_depth=3):
+|--- strict_speed <= 0.01
+|   |--- hang_time <= 0.29
+|   |   |--- strict_speed <= 0.01
+|   |   |   |--- class: 0
+|   |   |--- strict_speed >  0.01
+|   |   |   |--- class: 1
+|   |--- hang_time >  0.29
+|   |   |--- strict_speed <= 0.01
+|   |   |   |--- class: 0
+|   |   |--- strict_speed >  0.01
+|   |   |   |--- class: 0
+|--- strict_speed >  0.01
+|   |--- hang_time <= 0.40
+|   |   |--- fraction_traversed <= 0.44
+|   |   |   |--- class: 1
+|   |   |--- fraction_traversed >  0.44
+|   |   |   |--- class: 0
+|   |--- hang_time >  0.40
+|   |   |--- v3 <= 0.50
+|   |   |   |--- class: 1
+|   |   |--- v3 >  0.50
+|   |   |   |--- class: 0

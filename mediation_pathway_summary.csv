@@ -1,0 +1,10 @@
+Position,Effect_on_avg_speed,Interpretation,Predicted_hang_time_change,Strength
+v0,-0.000148,INCREASES hang_time (slows down transit),0.002316,WEAK
+v1,0.000303,REDUCES hang_time (speeds up pore transit),-0.004730,WEAK
+v2,0.000318,REDUCES hang_time (speeds up pore transit),-0.004973,WEAK
+v3,0.000108,REDUCES hang_time (speeds up pore transit),-0.001682,WEAK
+v4,0.000180,REDUCES hang_time (speeds up pore transit),-0.002814,WEAK
+v5,-0.000023,INCREASES hang_time (slows down transit),0.000362,WEAK
+v6,-0.000068,INCREASES hang_time (slows down transit),0.001068,WEAK
+v7,0.000244,REDUCES hang_time (speeds up pore transit),-0.003803,WEAK
+v8,-0.000483,INCREASES hang_time (slows down transit),0.007538,WEAK

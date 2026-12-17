@@ -1,0 +1,7 @@
+Label,Best_Model,Test_R2,Features,N_Estimators,Notes,Hidden_Layers
+avg_speed,RandomForest,0.22,Vector + Auxiliary,300.0,Weak signal; speed dominated by auxiliary features,
+strict_speed,RandomForest,0.12,Vector only,300.0,Similar to avg_speed; vector alone has limited signal,
+hang_time,MLPRegressor (with scaling),0.0706,Vector + engineered features + avg_speed,,Best achieved after feature engineering; still weak,"(64,32)"
+fraction_traversed,RandomForest,0.1,Vector only,300.0,Weak; exit rate partially driven by num_exited/num_entered,
+num_entered,RandomForest,0.54,Vector only,300.0,STRONGEST MODEL; binding site vectors are predictive,
+num_exited,RandomForest,0.48,Vector only,300.0,Good model; vectors predict exit rates well,

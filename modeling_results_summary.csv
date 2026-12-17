@@ -1,0 +1,34 @@
+Model,Label,Features,Test_MSE,Test_R2,CV,Auxiliary,Study,CV_R2,CV_Std,Hyperparameter_Search,Purpose,Top_Q_Threshold,Notes,Top_Q_Samples,Rest_Samples
+LinearRegression,avg_speed,Vector only,1e-06,-0.034,None,No,regress.py (80/20 split),,,,,,,,
+RidgeCV,avg_speed,Vector only,1e-06,-0.034,5-fold,No,regress.py (80/20 split),,,,,,,,
+LassoCV,avg_speed,Vector only,1e-06,-0.034,5-fold,No,regress.py (80/20 split),,,,,,,,
+RandomForest,avg_speed,Vector only,1e-06,0.14,None,No,regress.py (80/20 split),,,,,,,,
+MLPRegressor,avg_speed,Vector only,1e-06,0.12,None,No,regress.py (80/20 split),,,,,,,,
+LinearRegression,strict_speed,Vector only,1e-06,-0.065,None,No,regress.py (80/20 split),,,,,,,,
+RandomForest,strict_speed,Vector only,1e-06,0.12,None,No,regress.py (80/20 split),,,,,,,,
+LinearRegression,hang_time,Vector only,0.004,-0.23,None,No,regress.py (80/20 split),,,,,,,,
+RandomForest,hang_time,Vector only,0.003,-0.08,None,No,regress.py (80/20 split),,,,,,,,
+LinearRegression,fraction_traversed,Vector only,0.013,-0.15,None,No,regress.py (80/20 split),,,,,,,,
+RandomForest,fraction_traversed,Vector only,0.011,0.1,None,No,regress.py (80/20 split),,,,,,,,
+LinearRegression,num_entered,Vector only,27.0,0.42,None,No,regress.py (80/20 split),,,,,,,,
+RandomForest,num_entered,Vector only,20.0,0.54,None,No,regress.py (80/20 split),,,,,,,,
+LinearRegression,num_exited,Vector only,4.5,0.33,None,No,regress.py (80/20 split),,,,,,,,
+RandomForest,num_exited,Vector only,3.5,0.48,None,No,regress.py (80/20 split),,,,,,,,
+LinearRegression,avg_speed,Vector + Auxiliary,1e-06,0.178,None,Yes,regress.py (80/20 split),,,,,,,,
+RandomForest,avg_speed,Vector + Auxiliary,1e-06,0.22,None,Yes,regress.py (80/20 split),,,,,,,,
+RandomForest,hang_time,Vector + engineered,0.0031,-0.105,,Yes,enhanced_hangtime.py (80/20 split),0.1666,0.08,RandomizedSearchCV (20 iter),,,,,
+HistGradientBoosting,hang_time,Vector + engineered,0.0032,-0.095,,Yes,enhanced_hangtime.py (80/20 split),0.12,0.09,RandomizedSearchCV (20 iter),,,,,
+MLPRegressor,hang_time,Vector + engineered,0.0036,0.0706,,Yes,enhanced_hangtime.py (80/20 split),0.095,0.085,RandomizedSearchCV (20 iter),,,,,
+RandomForest,hang_time,Vector (log-transformed target),0.42,-0.12,,No,enhanced_hangtime.py (80/20 split),0.15,0.075,RandomizedSearchCV (20 iter),,,,,
+DecisionTree (max_depth=3),hang_time,Vector only,,,,,Decision Tree Rules,,,,Rules extraction,0.3982,Separates top-quartile from rest,,
+DecisionTree (max_depth=3),avg_speed,Vector + Auxiliary,,,,,Decision Tree Rules,,,,Rules extraction,0.0055,Separates top-quartile from rest,,
+DecisionTree (max_depth=3),strict_speed,Vector + Auxiliary,,,,,Decision Tree Rules,,,,Rules extraction,0.0077,Separates top-quartile from rest,,
+DecisionTree (max_depth=3),fraction_traversed,Vector + Auxiliary,,,,,Decision Tree Rules,,,,Rules extraction,0.3103,Separates top-quartile from rest,,
+DecisionTree (max_depth=3),num_entered,Vector + Auxiliary,,,,,Decision Tree Rules,,,,Rules extraction,30.0,Separates top-quartile from rest,,
+DecisionTree (max_depth=3),num_exited,Vector + Auxiliary,,,,,Decision Tree Rules,,,,Rules extraction,9.0,Separates top-quartile from rest,,
+RandomForest (probabilistic analysis),hang_time,Vector only,,,,,Probabilistic Rules,,,,Probability extraction,,"P(1|top-q), P(1|rest), differences",65.0,195.0
+RandomForest (probabilistic analysis),avg_speed,Vector + Auxiliary,,,,,Probabilistic Rules,,,,Probability extraction,,"P(1|top-q), P(1|rest), differences",65.0,195.0
+RandomForest (probabilistic analysis),strict_speed,Vector + Auxiliary,,,,,Probabilistic Rules,,,,Probability extraction,,"P(1|top-q), P(1|rest), differences",65.0,195.0
+RandomForest (probabilistic analysis),fraction_traversed,Vector + Auxiliary,,,,,Probabilistic Rules,,,,Probability extraction,,"P(1|top-q), P(1|rest), differences",66.0,194.0
+RandomForest (probabilistic analysis),num_entered,Vector + Auxiliary,,,,,Probabilistic Rules,,,,Probability extraction,,"P(1|top-q), P(1|rest), differences",74.0,186.0
+RandomForest (probabilistic analysis),num_exited,Vector + Auxiliary,,,,,Probabilistic Rules,,,,Probability extraction,,"P(1|top-q), P(1|rest), differences",66.0,194.0

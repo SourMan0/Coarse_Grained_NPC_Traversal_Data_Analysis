@@ -1,0 +1,26 @@
+Label: num_entered
+Top-quartile threshold (>=): 30.0
+
+Decision tree rules (max_depth=3):
+|--- v7 <= 0.50
+|   |--- fraction_traversed <= 0.13
+|   |   |--- v8 <= 0.50
+|   |   |   |--- class: 0
+|   |   |--- v8 >  0.50
+|   |   |   |--- class: 1
+|   |--- fraction_traversed >  0.13
+|   |   |--- num_exited <= 7.50
+|   |   |   |--- class: 0
+|   |   |--- num_exited >  7.50
+|   |   |   |--- class: 0
+|--- v7 >  0.50
+|   |--- num_exited <= 10.50
+|   |   |--- fraction_traversed <= 0.30
+|   |   |   |--- class: 0
+|   |   |--- fraction_traversed >  0.30
+|   |   |   |--- class: 0
+|   |--- num_exited >  10.50
+|   |   |--- fraction_traversed <= 0.39
+|   |   |   |--- class: 1
+|   |   |--- fraction_traversed >  0.39
+|   |   |   |--- class: 0

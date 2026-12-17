@@ -1,0 +1,28 @@
+# ---- Manuscript sources and exports -------------------------------------
+# The LaTeX manuscripts live in Overleaf; these folders are working copies
+# that get re-downloaded/re-zipped constantly and should not be versioned here.
+Coarse_Grained_Research_Paper/
+Coarse_Grained_Paper_BJ/
+Biophysical_Journal_Template/
+*.zip
+
+# LaTeX build artifacts (in case a manuscript folder is ever un-ignored)
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+
+# ---- Python -------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# ---- macOS --------------------------------------------------------------
+.DS_Store

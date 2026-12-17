@@ -1,0 +1,39 @@
+Top hang threshold: 0.3981851088507744
+UNADJUSTED model (top_hang ~ v2):
+                           Logit Regression Results                           
+==============================================================================
+Dep. Variable:               top_hang   No. Observations:                  260
+Model:                          Logit   Df Residuals:                      258
+Method:                           MLE   Df Model:                            1
+Date:                Fri, 13 Feb 2026   Pseudo R-squ.:                0.007710
+Time:                        12:41:43   Log-Likelihood:                -145.08
+converged:                       True   LL-Null:                       -146.21
+Covariance Type:            nonrobust   LLR p-value:                    0.1332
+==============================================================================
+                 coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------
+const         -1.3994      0.256     -5.463      0.000      -1.901      -0.897
+v2             0.4573      0.310      1.477      0.140      -0.149       1.064
+==============================================================================
+ADJUSTED model (top_hang ~ v2 + avg_speed):
+                           Logit Regression Results                           
+==============================================================================
+Dep. Variable:               top_hang   No. Observations:                  260
+Model:                          Logit   Df Residuals:                      257
+Method:                           MLE   Df Model:                            2
+Date:                Fri, 13 Feb 2026   Pseudo R-squ.:                  0.1367
+Time:                        12:41:43   Log-Likelihood:                -126.22
+converged:                       True   LL-Null:                       -146.21
+Covariance Type:            nonrobust   LLR p-value:                 2.082e-09
+==============================================================================
+                 coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          2.1351      0.694      3.077      0.002       0.775       3.495
+v2             0.7539      0.337      2.237      0.025       0.093       1.414
+avg_speed   -834.6681    158.835     -5.255      0.000   -1145.979    -523.357
+==============================================================================
+
+Conditional P(top|v2=1) across avg_speed tertiles:
+ tertile 0: n=51, P(top|v2=1)=0.529
+ tertile 1: n=48, P(top|v2=1)=0.208
+ tertile 2: n=65, P(top|v2=1)=0.138

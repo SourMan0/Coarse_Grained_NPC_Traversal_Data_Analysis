@@ -1,0 +1,4 @@
+outcome,n_molecules,n_versions,var_between_version,var_within_version,icc_ceiling,binding_sites_insample_r2
+hang,7083,259,0.0,0.09573210126711171,0.0,0.04892277364893738
+avg_speed,7083,259,0.0,4.847942478068941e-05,0.0,0.07157218255270703
+strict_speed,7083,259,0.0,5.096611128646229e-05,0.0,0.07682428077284142
